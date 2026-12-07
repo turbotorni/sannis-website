@@ -1,0 +1,44 @@
+{
+ "c1": {
+  "count": 121,
+  "fps": 24.0,
+  "ground": "#EBE6F2",
+  "width": 1280,
+  "height": 720
+ },
+ "c2": {
+  "count": 181,
+  "fps": 24.0,
+  "ground": "#EBE6F2",
+  "width": 1280,
+  "height": 720
+ },
+ "c3a": {
+  "count": 133,
+  "fps": 24.0,
+  "ground": "#3A2249",
+  "width": 1280,
+  "height": 720
+ },
+ "c3b": {
+  "count": 121,
+  "fps": 24.0,
+  "ground": "#3A2249",
+  "width": 1280,
+  "height": 720
+ },
+ "c4": {
+  "count": 97,
+  "fps": 24.0,
+  "ground": "#EDEEF4",
+  "width": 1280,
+  "height": 720
+ },
+ "c4loop": {
+  "count": 72,
+  "fps": 12.0,
+  "ground": "#EDEEF4",
+  "width": 1280,
+  "height": 720
+ }
+}
